@@ -1,0 +1,70 @@
+h4{
+    text-align: center;
+}
+
+form {
+
+}
+
+.modal-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+  
+  .modal-title svg {
+    color: #3f51b5;
+}
+  
+.table-cell-id {
+    color: #d4a017; /* Jaune sombre */
+}
+  
+.table-cell-entry-time {
+    color: #228B22; /* Vert */
+}
+  
+.button-delete {
+    color: red;
+    border-color: red;
+}
+
+nav {
+    background-color: #141414;
+    color: aliceblue;
+    height: 70px;
+    margin: 0%;
+    text-align: center;
+    margin: ;
+}
+p {
+    color: rgba(26,182,30,0.97);
+}
+  
+/* src/components/entry.css */
+.entry-container {
+    background-color: #004d00; /* Vert sombre */
+    min-height: 100vh;
+    padding: 20px;
+  }
+  
+  .modal-container {
+    background-color: #003300; /* Vert plus foncé pour le fond du modal */
+  }
+  .modal-container {
+    background-color: #f0f8ff; /* Alice Blue */
+  }
+  
+  .table-cell-id {
+    color: #ea4d0d; /* Couleur pour les IDs */
+  }
+  
+  .table-cell-entry-time {
+    color: #e0ea0d; /* Couleur pour les heures d'entrée */
+  }
+  
+  .delete-button {
+    color: #ea4d0d;
+    border-color: #ea4d0d;
+  }
+  

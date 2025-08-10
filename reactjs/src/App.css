@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@1,6..12,200&display=swap');
+
+*{
+    margin:0;
+    padding:0 ;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+}
+
+main {
+    width: 100%;
+    padding: 20px;
+}
+
+.sidebar{
+    background: #141414;
+    color: aliceblue;
+    height: 100vh;
+    width: 300px;
+    transition: all 0.5s;
+}
+.top-section{
+    display: flex;
+    align-items: center;
+    padding: 20px 15px;
+}
+
+img{
+    height: 50px;
+}
+
+.bars{
+    display: flex;
+    font-size: 25px;
+    margin-left: 50px;
+}
+
+.link{
+    display: flex;
+    color: aliceblue;
+    padding: 10px 15px;
+    gap:15px;
+    transition: all 0.5s;
+}
+
+.link:hover{
+    background: rgba(26,182,30,0.97);
+    color: aliceblue;
+    transition: all 0.5s;
+}
+.active{
+    background: rgba(26,182,30,0.97);
+    color: aliceblue;
+}
+
+.icon, .link_text{
+    font-size: 20px;
+    font-family: 'Nunito Sans', sans-serif;
+}
+/* src/App.css */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  #root {
+    height: 100%;
+  }
+  
+  .login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #1b5e20 0%, #004d40 100%);
+  }
+  

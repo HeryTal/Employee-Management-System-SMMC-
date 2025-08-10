@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata&family=Nunito+Sans:ital,opsz,wght@1,6..12,200&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata&family=Nunito+Sans:ital,opsz,wght@1,6..12,200&family=Poppins:wght@500&family=Roboto+Mono:ital@1&family=Roboto:ital@1&display=swap');
+*{
+    margin: 0;
+    padding:0
+}
+/* Style pour le fond de la page */
+.background {
+    background-color: rgba(26,182,30,0.97);; /* Couleur de fond de la page */
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-radius: 10px;
+}
+
+/* Style pour l'heure */
+.time-container {
+    background-color: #333; /* Couleur de fond pour l'heure */
+    color: white; /* Couleur du texte pour l'heure */
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.time {
+    font-size: 2rem; /* Taille de la police */
+    margin: 0; /* Supprime les marges par défaut */
+    font-family: 'Inconsolata', monospace;
+    font-family: 'Nunito Sans', sans-serif;
+    /* Ajoutez d'autres styles pour personnaliser l'apparence de l'heure */
+}
+
+/* Style pour le contenu */
+.content {
+    /* Styles pour le contenu de la page */
+    /* ... Ajoutez vos styles pour le contenu existant ici */
+}
+/* YourComponent.css */
+
+.timepicker-container {
+    margin-bottom: 20px;
+
+}
+
+.timepicker-label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+/* Votre fichier de style CSS */
+
+.clock-style {
+    width: 200px; /* Ajustez la taille selon vos besoins */
+    height: 200px; /* Ajustez la taille selon vos besoins */
+    display: block;
+    margin-top: 8px;
+}
+
+.roboto-font {
+    font-family: 'Inconsolata', monospace;
+    font-family: 'Nunito Sans', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Roboto', sans-serif;
+    font-family: 'Roboto Mono', monospace;
+}
+
+.timepicker-input {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+
+

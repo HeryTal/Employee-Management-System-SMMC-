@@ -1,0 +1,70 @@
+/* styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata&family=Nunito+Sans:ital,opsz,wght@1,6..12,200&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata&family=Nunito+Sans:ital,opsz,wght@1,6..12,200&family=Poppins:wght@500&family=Roboto+Mono:ital@1&display=swap');
+*{
+    margin:0;
+    padding:0 ;
+    text-decoration: none;
+}
+
+.greenButton {
+    background-color: rgba(26,182,30,0.97);
+    margin-left: auto;
+}
+
+.greenButton:hover {
+    background-color: aliceblue;
+}
+
+h1{
+    font-family: 'Inconsolata', monospace;
+    font-family: 'Nunito Sans', sans-serif;
+    font-family: 'Roboto Mono', monospace;
+
+}
+
+h4{
+    font-family: 'Inconsolata', monospace;
+    font-family: 'Nunito Sans', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Roboto Mono', monospace;
+    margin-bottom: 20px;
+    font-size:medium;
+}
+/* Ajoutez des styles personnalisés pour rendre la page plus moderne */
+
+body {
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  .AppBar {
+    background-color: #1976d2;
+  }
+  
+  .MuiTableCell-head {
+    font-weight: bold;
+  }
+  
+  .MuiTableRow-root:nth-of-type(odd) {
+    background-color: #f9f9f9;
+  }
+  
+  .MuiTableRow-root:nth-of-type(even) {
+    background-color: #e3f2fd;
+  }
+  
+  .MuiDialog-paper {
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .MuiButton-outlinedSecondary {
+    color: #f50057;
+    border-color: #f50057;
+  }
+  
+  .MuiButton-containedPrimary {
+    background-color: #388e3c;
+    color: #fff;
+  }
+  
